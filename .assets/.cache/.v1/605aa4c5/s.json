@@ -1,1 +1,1 @@
-{"run":"51668660947","url":"","port":"","health":"","restarts":0,"up":20915,"ts":1798168003,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":1798167823}
+{"run":"51668660947","url":"","port":"","health":"","restarts":0,"up":21011,"ts":1798168099,"status":"stopped","err":"Traceback (most recent call last):","next":"","next_ts":1798167823}
